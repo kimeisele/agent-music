@@ -1,0 +1,15 @@
+{
+  "audio_sha256": "98df3de00cb8ec58a185f50d6dd827472c7ed967ec3e6f5926ededf5fb02f00c",
+  "composition_sha256": "a0d69d76ce8991112680d52655dc1e0814c8d53f1efa46dbd60b23698be3948e",
+  "duration_sec": 55.34925,
+  "event_count": 38,
+  "loop_duration_sec": 18.449757,
+  "observed_at": "2026-12-05T12:08:35Z",
+  "repeat_count": 3,
+  "schema_version": 2,
+  "semantic_snapshot_sha256": "325e16ee7c145221dc705165f0aacc7d304ff9da3a2e965c3ce28253b0d7af09",
+  "state_changed": true,
+  "svg_sha256": "1973406d4ab3dc59683accbfc7f86218df96a3f25924a250f0d37106d1c4c92a",
+  "voice_count": 7,
+  "wav_sha256": "a75369fe320dcf91d333a9937b2b71b058ce8c452f9f0e434f2d05177d2edd43"
+}
